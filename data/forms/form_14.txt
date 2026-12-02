@@ -1,0 +1,12 @@
+INTAKE FORM
+
+Henry Walsh
+DOB 3/8/1971
+phone 619 555 0148
+hwalsh@example.com
+
+insurance: Cigna Dental   member id: U44019283   group: CG118820
+
+allergies: none
+meds: omeprazole
+reason: filling fell out

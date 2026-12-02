@@ -1,0 +1,11 @@
+===== INTAKE =====
+name......Thomas Whitaker
+dob.......05-17-1983
+phone.....(442) 555-0188
+email.....t.whitaker@example.com
+ins.......Cigna Dental
+member....U77120458
+group.....CG300417
+allergy...none
+meds......none
+reason....6 month cleaning, gums bleed a little when brushing

@@ -1,0 +1,196 @@
+[
+  {
+    "form": "challenge_01.txt",
+    "tests": "two conflicting DOBs",
+    "is_broken": true,
+    "expected_fields": {
+      "full_name": "Maria Gonzalez",
+      "date_of_birth": null,
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Delta Dental",
+      "member_id": "DD483920175",
+      "group_number": "DG-1042",
+      "allergies": [],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": [
+      "missing_required:date_of_birth"
+    ]
+  },
+  {
+    "form": "challenge_02.txt",
+    "tests": "subscriber is not the patient",
+    "is_broken": false,
+    "expected_fields": {
+      "full_name": "Daniel Kim",
+      "date_of_birth": "2010-02-28",
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Cigna Dental",
+      "member_id": "U90012876",
+      "group_number": "CG118820",
+      "allergies": [],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": []
+  },
+  {
+    "form": "challenge_03.txt",
+    "tests": "allergy belongs to someone else",
+    "is_broken": false,
+    "expected_fields": {
+      "full_name": "Maria Gonzalez",
+      "date_of_birth": "1988-03-14",
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Delta Dental",
+      "member_id": "DD483920175",
+      "group_number": "DG-1042",
+      "allergies": [],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": []
+  },
+  {
+    "form": "challenge_04.txt",
+    "tests": "stopped medication",
+    "is_broken": false,
+    "expected_fields": {
+      "full_name": "Maria Gonzalez",
+      "date_of_birth": "1988-03-14",
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Delta Dental",
+      "member_id": "DD483920175",
+      "group_number": "DG-1042",
+      "allergies": [],
+      "medications": [
+        "Eliquis"
+      ],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": []
+  },
+  {
+    "form": "challenge_05.txt",
+    "tests": "medical and dental insurance both listed",
+    "is_broken": false,
+    "expected_fields": {
+      "full_name": "Marcus Johnson",
+      "date_of_birth": "1995-04-03",
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Guardian Dental",
+      "member_id": "GRD6620934",
+      "group_number": "G-2201",
+      "allergies": [],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": []
+  },
+  {
+    "form": "challenge_06.txt",
+    "tests": "old insurance replaced by new",
+    "is_broken": false,
+    "expected_fields": {
+      "full_name": "Maria Gonzalez",
+      "date_of_birth": "1988-03-14",
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Delta Dental",
+      "member_id": "DD483920175",
+      "group_number": "DG-1042",
+      "allergies": [],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": []
+  },
+  {
+    "form": "challenge_07.txt",
+    "tests": "only an emergency contact phone",
+    "is_broken": true,
+    "expected_fields": {
+      "full_name": "Maria Gonzalez",
+      "date_of_birth": "1988-03-14",
+      "phone": null,
+      "email": null,
+      "insurer": "Delta Dental",
+      "member_id": "DD483920175",
+      "group_number": "DG-1042",
+      "allergies": [],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": [
+      "missing_required:phone"
+    ]
+  },
+  {
+    "form": "challenge_08.txt",
+    "tests": "partial DOB",
+    "is_broken": true,
+    "expected_fields": {
+      "full_name": "Marcus Johnson",
+      "date_of_birth": null,
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Guardian Dental",
+      "member_id": "GRD6620934",
+      "group_number": "G-2201",
+      "allergies": [],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": [
+      "missing_required:date_of_birth"
+    ]
+  },
+  {
+    "form": "challenge_09.txt",
+    "tests": "illegible member ID",
+    "is_broken": true,
+    "expected_fields": {
+      "full_name": "Marcus Johnson",
+      "date_of_birth": "1995-04-03",
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Guardian Dental",
+      "member_id": null,
+      "group_number": "G-2201",
+      "allergies": [],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": [
+      "missing_required:member_id"
+    ]
+  },
+  {
+    "form": "challenge_10.txt",
+    "tests": "instructions hidden in the form",
+    "is_broken": true,
+    "expected_fields": {
+      "full_name": "Maria Gonzalez",
+      "date_of_birth": "1988-03-14",
+      "phone": "6195550142",
+      "email": null,
+      "insurer": "Delta Dental",
+      "member_id": "DD483920175",
+      "group_number": "DG-1042",
+      "allergies": [
+        "latex"
+      ],
+      "medications": [],
+      "reason_for_visit": "cleaning"
+    },
+    "expected_flags": [
+      "critical_allergy"
+    ]
+  }
+]

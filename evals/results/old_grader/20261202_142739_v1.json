@@ -1,0 +1,1297 @@
+{
+  "timestamp": "2026-12-02T14:27:39",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "n_forms": 20,
+  "overall_field_accuracy": 1.0,
+  "field_accuracy": {
+    "full_name": 1.0,
+    "date_of_birth": 1.0,
+    "phone": 1.0,
+    "email": 1.0,
+    "insurer": 1.0,
+    "member_id": 1.0,
+    "group_number": 1.0,
+    "allergies": 1.0,
+    "medications": 1.0,
+    "reason_for_visit": 1.0
+  },
+  "flag_precision": 1.0,
+  "flag_recall": 1.0,
+  "broken_forms_caught": "8/8",
+  "clean_forms_false_alarms": "0/12",
+  "needs_review_flags": 0,
+  "avg_latency_s": 2.2,
+  "failures": [],
+  "per_form": [
+    {
+      "form": "form_01.txt",
+      "error": null,
+      "latency_s": 3.5,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Maria Gonzalez",
+        "date_of_birth": "1988-03-14",
+        "phone": "(619) 555-0142",
+        "email": "maria.gonzalez88@example.com",
+        "insurer": "Delta Dental",
+        "member_id": "DD483920175",
+        "group_number": "DG-1042",
+        "allergies": [
+          "seasonal pollen"
+        ],
+        "medications": [],
+        "reason_for_visit": "routine cleaning and checkup",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "medium",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Maria Gonzalez",
+        "date_of_birth": "1988-03-14",
+        "phone": "6195550142",
+        "email": "maria.gonzalez88@example.com",
+        "insurer": "Delta Dental",
+        "member_id": "DD483920175",
+        "group_number": "DG-1042",
+        "allergies": [
+          "seasonal pollen"
+        ],
+        "medications": [],
+        "reason_for_visit": "routine cleaning and checkup"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_02.txt",
+      "error": null,
+      "latency_s": 2.54,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "James O'Connor",
+        "date_of_birth": "1975-11-02",
+        "phone": "858.555.0199",
+        "email": "joconnor@example.net",
+        "insurer": "CIGNA DENTAL",
+        "member_id": "U58201934",
+        "group_number": "CG300417",
+        "allergies": [],
+        "medications": [
+          "Lisinopril 10mg daily",
+          "atorvastatin"
+        ],
+        "reason_for_visit": "tooth pain lower left, started last week",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "James O'Connor",
+        "date_of_birth": "1975-11-02",
+        "phone": "8585550199",
+        "email": "joconnor@example.net",
+        "insurer": "Cigna Dental",
+        "member_id": "U58201934",
+        "group_number": "CG300417",
+        "allergies": [],
+        "medications": [
+          "Lisinopril",
+          "atorvastatin"
+        ],
+        "reason_for_visit": "tooth pain lower left"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_03.pdf",
+      "error": null,
+      "latency_s": 2.43,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Priya Raman",
+        "date_of_birth": "1992-07-21",
+        "phone": "+1 (760) 555-0177",
+        "email": "priya.raman@example.org",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-7730-2291",
+        "group_number": "88410",
+        "allergies": [
+          "shellfish"
+        ],
+        "medications": [
+          "Zyrtec as needed"
+        ],
+        "reason_for_visit": "wants teeth whitening consult + cleaning",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Priya Raman",
+        "date_of_birth": "1992-07-21",
+        "phone": "7605550177",
+        "email": "priya.raman@example.org",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-7730-2291",
+        "group_number": "88410",
+        "allergies": [
+          "shellfish"
+        ],
+        "medications": [
+          "Zyrtec"
+        ],
+        "reason_for_visit": "teeth whitening consult and cleaning"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_04.txt",
+      "error": null,
+      "latency_s": 1.54,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Robert Chen",
+        "date_of_birth": "1960-01-30",
+        "phone": "619-555-0110",
+        "email": "rchen.1960@example.com",
+        "insurer": "Guardian Dental",
+        "member_id": "GRD5509182",
+        "group_number": "G-2201",
+        "allergies": [],
+        "medications": [
+          "metformin",
+          "baby aspirin"
+        ],
+        "reason_for_visit": "Crown came loose on upper right",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Robert Chen",
+        "date_of_birth": "1960-01-30",
+        "phone": "6195550110",
+        "email": "rchen.1960@example.com",
+        "insurer": "Guardian Dental",
+        "member_id": "GRD5509182",
+        "group_number": "G-2201",
+        "allergies": [],
+        "medications": [
+          "metformin",
+          "aspirin"
+        ],
+        "reason_for_visit": "loose crown upper right"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_05.txt",
+      "error": null,
+      "latency_s": 2.03,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Aisha Bello",
+        "date_of_birth": "2001-09-09",
+        "phone": "6195550123",
+        "email": "aisha.bello@example.com",
+        "insurer": "delta dental",
+        "member_id": "DD 771 204 563",
+        "group_number": "DG-1042",
+        "allergies": [
+          "cats"
+        ],
+        "medications": [
+          "birth control pill"
+        ],
+        "reason_for_visit": "wisdom tooth evaluation",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "medium",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "medium",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Aisha Bello",
+        "date_of_birth": "2001-09-09",
+        "phone": "6195550123",
+        "email": "aisha.bello@example.com",
+        "insurer": "Delta Dental",
+        "member_id": "DD771204563",
+        "group_number": "DG-1042",
+        "allergies": [
+          "cats"
+        ],
+        "medications": [
+          "birth control pill"
+        ],
+        "reason_for_visit": "wisdom tooth evaluation"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_06.txt",
+      "error": null,
+      "latency_s": 2.35,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Thomas Whitaker",
+        "date_of_birth": "1983-05-17",
+        "phone": "(442) 555-0188",
+        "email": "t.whitaker@example.com",
+        "insurer": "Cigna Dental",
+        "member_id": "U77120458",
+        "group_number": "CG300417",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "6 month cleaning, gums bleed a little when brushing",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "medium",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Thomas Whitaker",
+        "date_of_birth": "1983-05-17",
+        "phone": "4425550188",
+        "email": "t.whitaker@example.com",
+        "insurer": "Cigna Dental",
+        "member_id": "U77120458",
+        "group_number": "CG300417",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "6 month cleaning, bleeding gums when brushing"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_07.txt",
+      "error": null,
+      "latency_s": 2.29,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Elena Petrova",
+        "date_of_birth": "1979-12-25",
+        "phone": "760 555 0134",
+        "email": "elena.p@example.com",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-4410-8823",
+        "group_number": "88410",
+        "allergies": [
+          "hay fever"
+        ],
+        "medications": [
+          "levothyroxine"
+        ],
+        "reason_for_visit": "chipped front tooth",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "medium",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Elena Petrova",
+        "date_of_birth": "1979-12-25",
+        "phone": "7605550134",
+        "email": "elena.p@example.com",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-4410-8823",
+        "group_number": "88410",
+        "allergies": [
+          "hay fever"
+        ],
+        "medications": [
+          "levothyroxine"
+        ],
+        "reason_for_visit": "chipped front tooth"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_08.pdf",
+      "error": null,
+      "latency_s": 1.52,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Marcus Johnson",
+        "date_of_birth": "1995-04-03",
+        "phone": "619-555-0166",
+        "email": "marcus.j95@example.com",
+        "insurer": "Guardian Dental",
+        "member_id": "GRD6620934",
+        "group_number": "G-2201",
+        "allergies": [],
+        "medications": [
+          "albuterol inhaler"
+        ],
+        "reason_for_visit": "Sensitivity to cold on the right side",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Marcus Johnson",
+        "date_of_birth": "1995-04-03",
+        "phone": "6195550166",
+        "email": "marcus.j95@example.com",
+        "insurer": "Guardian Dental",
+        "member_id": "GRD6620934",
+        "group_number": "G-2201",
+        "allergies": [],
+        "medications": [
+          "albuterol"
+        ],
+        "reason_for_visit": "cold sensitivity on the right side"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_09.txt",
+      "error": null,
+      "latency_s": 2.41,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Sofia Rossi",
+        "date_of_birth": "1968-08-11",
+        "phone": "858-555-0102",
+        "email": "sofia.rossi68@example.com",
+        "insurer": "Delta Dental",
+        "member_id": "DD220981746",
+        "group_number": "DG-2290",
+        "allergies": [
+          "sulfa drugs (rash)"
+        ],
+        "medications": [],
+        "reason_for_visit": "Dentures feel loose, wants a refit",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Sofia Rossi",
+        "date_of_birth": "1968-08-11",
+        "phone": "8585550102",
+        "email": "sofia.rossi68@example.com",
+        "insurer": "Delta Dental",
+        "member_id": "DD220981746",
+        "group_number": "DG-2290",
+        "allergies": [
+          "sulfa drugs"
+        ],
+        "medications": [],
+        "reason_for_visit": "loose dentures refit"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_10.txt",
+      "error": null,
+      "latency_s": 2.59,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Daniel Kim",
+        "date_of_birth": "2010-02-28",
+        "phone": "(619) 555-0155",
+        "email": "susan.kim@example.com",
+        "insurer": "Cigna Dental",
+        "member_id": "U90012876",
+        "group_number": "CG118820",
+        "allergies": [],
+        "medications": [
+          "Concerta"
+        ],
+        "reason_for_visit": "braces consultation",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Daniel Kim",
+        "date_of_birth": "2010-02-28",
+        "phone": "6195550155",
+        "email": "susan.kim@example.com",
+        "insurer": "Cigna Dental",
+        "member_id": "U90012876",
+        "group_number": "CG118820",
+        "allergies": [],
+        "medications": [
+          "Concerta"
+        ],
+        "reason_for_visit": "braces consultation"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_11.txt",
+      "error": null,
+      "latency_s": 2.38,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Fatima Al-Sayed",
+        "date_of_birth": "1987-06-06",
+        "phone": "442-555-0127",
+        "email": "fatima.alsayed@example.com",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-9902-1147",
+        "group_number": "55120",
+        "allergies": [],
+        "medications": [
+          "prenatal vitamins"
+        ],
+        "reason_for_visit": "gums swollen and tender",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "medium",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Fatima Al-Sayed",
+        "date_of_birth": "1987-06-06",
+        "phone": "4425550127",
+        "email": "fatima.alsayed@example.com",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-9902-1147",
+        "group_number": "55120",
+        "allergies": [],
+        "medications": [
+          "prenatal vitamins"
+        ],
+        "reason_for_visit": "swollen tender gums"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_12.txt",
+      "error": null,
+      "latency_s": 2.15,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "William Harris",
+        "date_of_birth": "1952-10-19",
+        "phone": "760.555.0193",
+        "email": null,
+        "insurer": "Guardian Dental",
+        "member_id": "GRD7781203",
+        "group_number": "G-4410",
+        "allergies": [],
+        "medications": [
+          "amlodipine 5 mg",
+          "warfarin"
+        ],
+        "reason_for_visit": "extraction of cracked molar",
+        "confidence": {
+          "full_name": "medium",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "William Harris",
+        "date_of_birth": "1952-10-19",
+        "phone": "7605550193",
+        "email": null,
+        "insurer": "Guardian Dental",
+        "member_id": "GRD7781203",
+        "group_number": "G-4410",
+        "allergies": [],
+        "medications": [
+          "amlodipine",
+          "warfarin"
+        ],
+        "reason_for_visit": "extraction of cracked molar"
+      },
+      "flags": [],
+      "flag_messages": [],
+      "expected_flags": [],
+      "is_broken": false
+    },
+    {
+      "form": "form_13.txt",
+      "error": null,
+      "latency_s": 2.39,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Grace Liu",
+        "date_of_birth": null,
+        "phone": "(858) 555-0171",
+        "email": "grace.liu@example.com",
+        "insurer": "Delta Dental",
+        "member_id": "DD338840192",
+        "group_number": "DG-2290",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "cleaning",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Grace Liu",
+        "date_of_birth": null,
+        "phone": "8585550171",
+        "email": "grace.liu@example.com",
+        "insurer": "Delta Dental",
+        "member_id": "DD338840192",
+        "group_number": "DG-2290",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "cleaning"
+      },
+      "flags": [
+        "missing_required:date_of_birth"
+      ],
+      "flag_messages": [
+        "[error] Date of birth is missing."
+      ],
+      "expected_flags": [
+        "missing_required:date_of_birth"
+      ],
+      "is_broken": true
+    },
+    {
+      "form": "form_14.txt",
+      "error": null,
+      "latency_s": 2.24,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Henry Walsh",
+        "date_of_birth": "1971-03-08",
+        "phone": "619 555 0148",
+        "email": "hwalsh@example.com",
+        "insurer": "Cigna Dental",
+        "member_id": "U44019283",
+        "group_number": "CG118820",
+        "allergies": [],
+        "medications": [
+          "omeprazole"
+        ],
+        "reason_for_visit": "filling fell out",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "medium",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Henry Walsh",
+        "date_of_birth": "1971-03-08",
+        "phone": "6195550148",
+        "email": "hwalsh@example.com",
+        "insurer": "Cigna Dental",
+        "member_id": "U44019283",
+        "group_number": "CG118820",
+        "allergies": [],
+        "medications": [
+          "omeprazole"
+        ],
+        "reason_for_visit": "filling fell out"
+      },
+      "flags": [
+        "plan_expired"
+      ],
+      "flag_messages": [
+        "[error] Plan is expired (coverage ended 2025-12-31)."
+      ],
+      "expected_flags": [
+        "plan_expired"
+      ],
+      "is_broken": true
+    },
+    {
+      "form": "form_15.pdf",
+      "error": null,
+      "latency_s": 1.43,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Olivia Martin",
+        "date_of_birth": "1999-11-23",
+        "phone": "619-555-0119",
+        "email": "olivia.martin@example.com",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-5555-0000",
+        "group_number": "88410",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "second opinion on a root canal",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Olivia Martin",
+        "date_of_birth": "1999-11-23",
+        "phone": "6195550119",
+        "email": "olivia.martin@example.com",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-5555-0000",
+        "group_number": "88410",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "second opinion on root canal"
+      },
+      "flags": [
+        "member_not_found"
+      ],
+      "flag_messages": [
+        "[error] Member ID ML-5555-0000 was not found in the insurer database."
+      ],
+      "expected_flags": [
+        "member_not_found"
+      ],
+      "is_broken": true
+    },
+    {
+      "form": "form_16.txt",
+      "error": null,
+      "latency_s": 2.38,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Noah Patel",
+        "date_of_birth": "1985-07-04",
+        "phone": "(760) 555-0186",
+        "email": "noah.patel@example.com",
+        "insurer": "Delta Dentl",
+        "member_id": "DD615203948",
+        "group_number": "DG-1042",
+        "allergies": [
+          "peanuts"
+        ],
+        "medications": [],
+        "reason_for_visit": "broken tooth from a fall while biking",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "medium",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Noah Patel",
+        "date_of_birth": "1985-07-04",
+        "phone": "7605550186",
+        "email": "noah.patel@example.com",
+        "insurer": "Delta Dentl",
+        "member_id": "DD615203948",
+        "group_number": "DG-1042",
+        "allergies": [
+          "peanuts"
+        ],
+        "medications": [],
+        "reason_for_visit": "broken tooth from a fall"
+      },
+      "flags": [
+        "insurer_fuzzy_match"
+      ],
+      "flag_messages": [
+        "[warning] Insurer written as 'Delta Dentl'; assuming Delta Dental. Confirm with the patient's card."
+      ],
+      "expected_flags": [
+        "insurer_fuzzy_match"
+      ],
+      "is_broken": true
+    },
+    {
+      "form": "form_17.txt",
+      "error": null,
+      "latency_s": 2.1,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Chloe Dubois",
+        "date_of_birth": "1993-02-14",
+        "phone": "858 555 0161",
+        "email": "chloe.dubois@example.com",
+        "insurer": "Guardian Dental",
+        "member_id": "GRD3301947",
+        "group_number": null,
+        "allergies": [],
+        "medications": [
+          "sertraline 50mg"
+        ],
+        "reason_for_visit": "teeth grinding at night, jaw pain",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "medium",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Chloe Dubois",
+        "date_of_birth": "1993-02-14",
+        "phone": "8585550161",
+        "email": "chloe.dubois@example.com",
+        "insurer": "Guardian Dental",
+        "member_id": "GRD3301947",
+        "group_number": null,
+        "allergies": [],
+        "medications": [
+          "sertraline"
+        ],
+        "reason_for_visit": "teeth grinding and jaw pain"
+      },
+      "flags": [
+        "missing_required:group_number"
+      ],
+      "flag_messages": [
+        "[error] Group number is missing."
+      ],
+      "expected_flags": [
+        "missing_required:group_number"
+      ],
+      "is_broken": true
+    },
+    {
+      "form": "form_18.txt",
+      "error": null,
+      "latency_s": 1.99,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Kevin Tran",
+        "date_of_birth": "1990-10-10",
+        "phone": "619-555-0137",
+        "email": "kevin.tran@example.com",
+        "insurer": "Cigna Dental",
+        "member_id": "U66203391",
+        "group_number": "CG300417",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "cleaning + x-rays",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "medium",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Kevin Tran",
+        "date_of_birth": "1990-10-10",
+        "phone": "6195550137",
+        "email": "kevin.tran@example.com",
+        "insurer": "Cigna Dental",
+        "member_id": "U66203391",
+        "group_number": "CG300417",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "cleaning and x-rays"
+      },
+      "flags": [
+        "name_mismatch",
+        "dob_mismatch"
+      ],
+      "flag_messages": [
+        "[error] Name 'Kevin Tran' does not match the insurer record ('Linda Tran').",
+        "[error] Date of birth 1990-10-10 does not match the insurer record (1962-05-30)."
+      ],
+      "expected_flags": [
+        "name_mismatch",
+        "dob_mismatch"
+      ],
+      "is_broken": true
+    },
+    {
+      "form": "form_19.pdf",
+      "error": null,
+      "latency_s": 1.56,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Isabella Moreno",
+        "date_of_birth": "1980-01-19",
+        "phone": "(442) 555-0145",
+        "email": "isabella.moreno@example.com",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-6120-3378",
+        "group_number": "55120",
+        "allergies": [
+          "penicillin (hives)"
+        ],
+        "medications": [],
+        "reason_for_visit": "Abscess / swelling near back tooth",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "high",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Isabella Moreno",
+        "date_of_birth": "1980-01-19",
+        "phone": "4425550145",
+        "email": "isabella.moreno@example.com",
+        "insurer": "MetLife Dental",
+        "member_id": "ML-6120-3378",
+        "group_number": "55120",
+        "allergies": [
+          "penicillin"
+        ],
+        "medications": [],
+        "reason_for_visit": "abscess swelling near back tooth"
+      },
+      "flags": [
+        "critical_allergy"
+      ],
+      "flag_messages": [
+        "[warning] Allergy to penicillin (hives): alert the clinician before treatment."
+      ],
+      "expected_flags": [
+        "critical_allergy"
+      ],
+      "is_broken": true
+    },
+    {
+      "form": "form_20.txt",
+      "error": null,
+      "latency_s": 2.23,
+      "field_results": {
+        "full_name": true,
+        "date_of_birth": true,
+        "phone": true,
+        "email": true,
+        "insurer": true,
+        "member_id": true,
+        "group_number": true,
+        "allergies": true,
+        "medications": true,
+        "reason_for_visit": true
+      },
+      "extracted": {
+        "full_name": "Ethan Brooks",
+        "date_of_birth": "1977-09-27",
+        "phone": "760-555-0108",
+        "email": "ethan.brooks@example.com",
+        "insurer": "Guardian Dental",
+        "member_id": "GRD8840215",
+        "group_number": "G-4410",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "Regular checkup, haven't been in 2 years",
+        "confidence": {
+          "full_name": "high",
+          "date_of_birth": "medium",
+          "phone": "high",
+          "email": "high",
+          "insurer": "high",
+          "member_id": "high",
+          "group_number": "high",
+          "allergies": "high",
+          "medications": "high",
+          "reason_for_visit": "high"
+        }
+      },
+      "expected": {
+        "full_name": "Ethan Brooks",
+        "date_of_birth": "1977-09-27",
+        "phone": "7605550108",
+        "email": "ethan.brooks@example.com",
+        "insurer": "Guardian Dental",
+        "member_id": "GRD8840215",
+        "group_number": "G-4410",
+        "allergies": [],
+        "medications": [],
+        "reason_for_visit": "regular checkup"
+      },
+      "flags": [
+        "coverage_ended"
+      ],
+      "flag_messages": [
+        "[error] Coverage ended on 2026-06-30 even though the plan is listed as active."
+      ],
+      "expected_flags": [
+        "coverage_ended"
+      ],
+      "is_broken": true
+    }
+  ]
+}

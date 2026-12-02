@@ -1,0 +1,14 @@
+PATIENT INTAKE
+
+Name: Kevin Tran
+DOB: 10/10/1990
+Phone: 619-555-0137
+Email: kevin.tran@example.com
+
+Insurance: Cigna Dental
+Member ID: U66203391
+Group: CG300417
+
+Allergies: none
+Medications: none
+Reason: cleaning + x-rays

@@ -1,0 +1,12 @@
+Patient name: Noah Patel
+DOB: July 4 1985
+Phone: (760) 555-0186
+Email: noah.patel@example.com
+
+Insurance: Delta Dentl
+Member ID: DD615203948
+Group: DG-1042
+
+Allergies: peanuts
+Medications: none
+Reason: broken tooth from a fall while biking

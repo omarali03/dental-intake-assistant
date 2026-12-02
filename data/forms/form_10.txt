@@ -1,0 +1,15 @@
+MINOR PATIENT INTAKE (completed by parent/guardian)
+
+Child's name: Daniel Kim
+Child's DOB: 2/28/2010
+Parent/guardian: Susan Kim
+Best phone: (619) 555-0155
+Parent email: susan.kim@example.com
+
+Insurance (subscriber is parent): Cigna Dental
+Member ID: U90012876
+Group: CG118820
+
+Allergies: none
+Meds: ADHD medication (Concerta) on school days
+Reason: braces consultation

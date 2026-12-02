@@ -1,0 +1,173 @@
+[
+  {
+    "insurer": "Delta Dental",
+    "member_id": "DD483920175",
+    "group_number": "DG-1042",
+    "patient_name": "Maria Gonzalez",
+    "date_of_birth": "1988-03-14",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Cigna Dental",
+    "member_id": "U58201934",
+    "group_number": "CG300417",
+    "patient_name": "James O'Connor",
+    "date_of_birth": "1975-11-02",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "MetLife Dental",
+    "member_id": "ML-7730-2291",
+    "group_number": "88410",
+    "patient_name": "Priya Raman",
+    "date_of_birth": "1992-07-21",
+    "plan_status": "active",
+    "coverage_end_date": "2027-06-30"
+  },
+  {
+    "insurer": "Guardian Dental",
+    "member_id": "GRD5509182",
+    "group_number": "G-2201",
+    "patient_name": "Robert Chen",
+    "date_of_birth": "1960-01-30",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Delta Dental",
+    "member_id": "DD771204563",
+    "group_number": "DG-1042",
+    "patient_name": "Aisha Bello",
+    "date_of_birth": "2001-09-09",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Cigna Dental",
+    "member_id": "U77120458",
+    "group_number": "CG300417",
+    "patient_name": "Thomas Whitaker",
+    "date_of_birth": "1983-05-17",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "MetLife Dental",
+    "member_id": "ML-4410-8823",
+    "group_number": "88410",
+    "patient_name": "Elena Petrova",
+    "date_of_birth": "1979-12-25",
+    "plan_status": "active",
+    "coverage_end_date": "2027-06-30"
+  },
+  {
+    "insurer": "Guardian Dental",
+    "member_id": "GRD6620934",
+    "group_number": "G-2201",
+    "patient_name": "Marcus Johnson",
+    "date_of_birth": "1995-04-03",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Delta Dental",
+    "member_id": "DD220981746",
+    "group_number": "DG-2290",
+    "patient_name": "Sofia Rossi",
+    "date_of_birth": "1968-08-11",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Cigna Dental",
+    "member_id": "U90012876",
+    "group_number": "CG118820",
+    "patient_name": "Daniel Kim",
+    "date_of_birth": "2010-02-28",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "MetLife Dental",
+    "member_id": "ML-9902-1147",
+    "group_number": "55120",
+    "patient_name": "Fatima Al-Sayed",
+    "date_of_birth": "1987-06-06",
+    "plan_status": "active",
+    "coverage_end_date": "2027-06-30"
+  },
+  {
+    "insurer": "Guardian Dental",
+    "member_id": "GRD7781203",
+    "group_number": "G-4410",
+    "patient_name": "William Harris",
+    "date_of_birth": "1952-10-19",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Delta Dental",
+    "member_id": "DD338840192",
+    "group_number": "DG-2290",
+    "patient_name": "Grace Liu",
+    "date_of_birth": "1990-04-15",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Cigna Dental",
+    "member_id": "U44019283",
+    "group_number": "CG118820",
+    "patient_name": "Henry Walsh",
+    "date_of_birth": "1971-03-08",
+    "plan_status": "expired",
+    "coverage_end_date": "2025-12-31"
+  },
+  {
+    "insurer": "Delta Dental",
+    "member_id": "DD615203948",
+    "group_number": "DG-1042",
+    "patient_name": "Noah Patel",
+    "date_of_birth": "1985-07-04",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Guardian Dental",
+    "member_id": "GRD3301947",
+    "group_number": "G-2201",
+    "patient_name": "Chloe Dubois",
+    "date_of_birth": "1993-02-14",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "Cigna Dental",
+    "member_id": "U66203391",
+    "group_number": "CG300417",
+    "patient_name": "Linda Tran",
+    "date_of_birth": "1962-05-30",
+    "plan_status": "active",
+    "coverage_end_date": "2027-12-31"
+  },
+  {
+    "insurer": "MetLife Dental",
+    "member_id": "ML-6120-3378",
+    "group_number": "55120",
+    "patient_name": "Isabella Moreno",
+    "date_of_birth": "1980-01-19",
+    "plan_status": "active",
+    "coverage_end_date": "2027-06-30"
+  },
+  {
+    "insurer": "Guardian Dental",
+    "member_id": "GRD8840215",
+    "group_number": "G-4410",
+    "patient_name": "Ethan Brooks",
+    "date_of_birth": "1977-09-27",
+    "plan_status": "active",
+    "coverage_end_date": "2026-06-30"
+  }
+]

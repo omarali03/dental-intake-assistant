@@ -1,0 +1,14 @@
+Patient Intake
+
+Name: Grace Liu
+Date of Birth:
+Phone: (858) 555-0171
+Email: grace.liu@example.com
+
+Insurance: Delta Dental
+Member ID: DD338840192
+Group: DG-2290
+
+Allergies: none
+Medications: none
+Reason for visit: cleaning

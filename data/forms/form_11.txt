@@ -1,0 +1,10 @@
+Patient: Fatima Al-Sayed
+Phone: 442-555-0127
+Insurance: MetLife Dental
+Group No: 55120
+ID: ML-9902-1147
+DOB: 06/06/1987
+Email: fatima.alsayed@example.com
+Allergies: none known
+Medications: prenatal vitamins (I'm 5 months pregnant)
+Reason: gums swollen and tender

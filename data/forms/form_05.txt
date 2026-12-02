@@ -1,0 +1,14 @@
+New Patient Form
+
+Email: aisha.bello@example.com
+Phone: 6195550123
+Patient: Aisha Bello
+D.O.B.: 9/9/2001
+
+Primary dental plan: delta dental
+Member Number: DD 771 204 563
+Group Number: DG-1042
+
+Allergies: cats (not meds)
+Medications: birth control pill
+Why are you here today? wisdom tooth evaluation

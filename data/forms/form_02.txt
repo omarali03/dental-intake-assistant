@@ -1,0 +1,13 @@
+Intake form -- please print clearly
+
+Reason for Visit ..... tooth pain lower left, started last week
+Insurence co: CIGNA DENTAL
+Subscriber ID: U58201934     Grp: CG300417
+
+Name (Last, First): O'Connor, James
+DOB: Nov 2 1975
+Cell: 858.555.0199
+E-mail: joconnor@example.net
+
+Meds: Lisinopril 10mg daily, atorvastatin
+Allergies: NKDA

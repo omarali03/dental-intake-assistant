@@ -1,0 +1,13 @@
+Sofia Rossi
+sofia.rossi68@example.com | 858-555-0102
+
+dob: 11.08.1968 (day.month.year)
+
+Insurance
+  Delta Dental
+  Member: DD220981746
+  Group: DG-2290
+
+allergies - sulfa drugs give me a rash
+medications - none currently
+reason - dentures feel loose, want a refit

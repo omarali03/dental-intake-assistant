@@ -1,0 +1,12 @@
+New patient - Chloe Dubois
+Date of birth: 14/02/1993
+Phone: 858 555 0161
+Email: chloe.dubois@example.com
+
+Insurance: Guardian Dental
+Member ID: GRD3301947
+Group number: (don't know, will bring card next time)
+
+Allergies: none
+Medications: sertraline 50mg
+Reason: teeth grinding at night, jaw pain

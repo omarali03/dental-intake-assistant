@@ -1,0 +1,15 @@
+BRIGHTSMILE FAMILY DENTAL - NEW PATIENT INTAKE
+
+Patient Name: Maria Gonzalez
+Date of Birth: 03/14/1988
+Phone: (619) 555-0142
+Email: maria.gonzalez88@example.com
+
+INSURANCE
+Carrier: Delta Dental
+Member ID: DD483920175
+Group #: DG-1042
+
+Allergies: seasonal pollen
+Current Medications: none
+Reason for visit: routine cleaning and checkup

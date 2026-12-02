@@ -1,0 +1,13 @@
+Patient intake - Elena Petrova
+
+Born: December 25th, 1979
+Phone (home): 760 555 0134
+Email: elena.p@example.com
+
+Insurance carrier: MetLife Dental, ID ML-4410-8823, group 88410
+
+Anything else we should know?
+I'm on levothyroxine every morning. Very nervous about dental work,
+would like to discuss sedation options. Mild hay fever in spring.
+
+Visit: chipped front tooth

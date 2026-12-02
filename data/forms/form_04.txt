@@ -1,0 +1,9 @@
+PATIENT INFORMATION
+Robert Chen    DOB 1960-01-30    ph 619-555-0110
+email: rchen.1960@example.com
+
+Insurance -> Guardian Dental / member GRD5509182 / group G-2201
+
+Notes from patient: I take metformin twice a day and a baby aspirin.
+No allergies.
+Here because a crown came loose on upper right.
